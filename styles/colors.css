@@ -1,5 +1,26 @@
 :root {
-	--menu-bg: #2c2c2c;
+	/* BACKGROUNDS */
+	--bckg: #ffffff;
+
 	--button-bg: #0081f5;
-	--bckg-global: #ffffff;
+	--button-bg-light: #37ebed;
+
+	--menu-bg: #2c2c2c;
+
+	--footer-bg: #1f1f1f;
+	--footer-bg-darker: #000000;
+
+	--card-header-bg-one: #eaf4fe;
+	--card-header-bg-two: #fef4ee;
+	--card-header-bg-three: #e8fcf1;
+
+	/* FONTS */
+
+	--font: #2c3034;
+	--font-light: #fefefe;
+	--font-colored: var(--button-bg);
+
+	--card-header-font-one: #1685f5;
+	--card-header-font-two: #fdb06f;
+	--card-header-font-three: #16d36b;
 }
