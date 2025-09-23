@@ -101,7 +101,7 @@ a {
 
 @keyframes slide-in {
 	from {
-		max-height: 0;
+		max-height: 20%;
 	}
 
 	to {
