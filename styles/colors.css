@@ -18,6 +18,7 @@
 	/* FONTS */
 
 	--font: #2c3034;
+	--font-text: #717171;
 	--font-light: #fefefe;
 	--font-colored: var(--button-bg);
 

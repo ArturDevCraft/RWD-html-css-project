@@ -155,6 +155,76 @@ a {
 	margin-top: 80px;
 }
 
+/* FEATURES SECTION  */
+
+.features {
+	color: var(--font);
+	padding: 1em;
+}
+
+.features__wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 0 2em;
+}
+
+.features__title {
+	font-size: 3rem;
+	font-weight: 300;
+	margin: 1.3em 0;
+}
+
+.features__list {
+	list-style-type: none;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.features__list-item {
+	width: clamp(50px, 100%, 190px);
+}
+
+.features__icon {
+	padding: 1.5em;
+	border-radius: 13px;
+}
+
+.features__manage-ico {
+	background: linear-gradient(to right, #0281f5 0%, #5db2ff 100%);
+}
+
+.features__leaf-ico {
+	background: linear-gradient(to right, #feae5c 0%, #fd8d5e 100%);
+}
+
+.features__chat-ico {
+	background: linear-gradient(to right, #39ef8e 0%, #38ee8d 100%);
+}
+
+.features__article {
+	text-align-last: left;
+}
+
+.features__caption {
+	font-size: 1.8rem;
+	padding: 2em 0;
+}
+
+.features__text {
+	font-size: 1.6rem;
+	text-align: justify;
+	color: var(--font-text);
+	margin-bottom: 2em;
+}
+
+.features .button-download {
+	align-self: start;
+	margin-bottom: 2em;
+}
+
 @keyframes slidedown {
 	0% {
 		display: none;
