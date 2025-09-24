@@ -109,6 +109,9 @@ a {
 .navigation__menu-link:hover {
 	background-color: var(--menu-bg-hover);
 }
+.download-button {
+	display: none;
+}
 
 /* HEADER */
 .header {

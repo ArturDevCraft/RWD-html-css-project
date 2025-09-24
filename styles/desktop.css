@@ -1,0 +1,62 @@
+.navigation {
+	background: none;
+	justify-items: start;
+	justify-content: stretch;
+	grid-template-columns: auto auto auto;
+	overflow: visible;
+}
+
+.navigation__burger-icon {
+	display: none;
+}
+
+.navigation__menu {
+	animation: none;
+	display: flex;
+	flex-direction: row;
+	grid-column: auto;
+	justify-content: center;
+	position: relative;
+}
+
+.navigation__dropdown-menu {
+	display: none;
+}
+
+.header__content {
+	width: clamp(200px, 100%, 800px);
+	margin-top: 15em;
+	padding-left: 5em;
+}
+
+.navigation__menu-element:has(.navigation__dropdown-menu)
+	> .navigation__menu-link::after {
+	content: '>';
+	display: inline-block;
+	margin-left: 0.6em;
+	transform: rotate(90deg);
+}
+
+.navigation__menu-element:hover .navigation__dropdown-menu {
+	display: block;
+	position: absolute;
+	margin: 0;
+	width: auto;
+	white-space: nowrap;
+}
+
+.navigation__menu-link {
+	padding: 0.6em 1.5em;
+	border-radius: 8px;
+}
+
+.navigation__menu-link:hover {
+	background-color: rgba(255, 255, 255, 0.3);
+
+	color: var(--font);
+}
+
+.download-button {
+	display: block;
+	justify-self: end;
+}
