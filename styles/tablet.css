@@ -1,0 +1,23 @@
+.navigation {
+	padding: 1em 3em;
+}
+
+.header {
+	background-size: 100% 90%;
+}
+
+.header__wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: start;
+	justify-items: center;
+}
+
+.navigation {
+	grid-column: 1/3;
+}
+
+.header__content {
+	width: clamp(200px, 100%, 400px);
+	margin-top: 4.5em;
+}
