@@ -19,6 +19,7 @@ html {
 	display: flex;
 	flex-direction: row;
 	grid-column: auto;
+	margin-top: 0;
 	justify-content: center;
 	position: relative;
 }

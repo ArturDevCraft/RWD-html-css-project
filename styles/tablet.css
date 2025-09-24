@@ -3,7 +3,8 @@
 }
 
 .header {
-	background-size: 100% 90%;
+	background-size: cover;
+	background-position: bottom center;
 	padding-bottom: 80px;
 }
 

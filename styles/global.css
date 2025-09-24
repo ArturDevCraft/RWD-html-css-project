@@ -77,7 +77,8 @@ a {
 }
 
 .navigation__menu {
-	display: none;
+	display: block;
+	margin-top: -100%;
 	animation: 0.3s ease-out reverse forwards slideup;
 	font-size: 1.4rem;
 	flex-direction: column;
@@ -89,7 +90,7 @@ a {
 }
 
 .navigation__switch:checked + .navigation__menu {
-	display: block;
+	/* display: block; */
 	animation: 0.8s ease-out forwards slidedown;
 }
 
@@ -279,18 +280,14 @@ a {
 	font-size: 1.2em;
 }
 
+/* Mateusz zwróć uwagę na animację czemu nie działa na jednym tym samym keyframe :-)*/
 @keyframes slidedown {
 	0% {
-		display: none;
-	}
-	1% {
-		display: block;
 		margin-top: -100%;
 		opacity: 0;
 	}
 
 	100% {
-		display: block;
 		margin-top: 0;
 		opacity: 1;
 	}
@@ -298,16 +295,11 @@ a {
 
 @keyframes slideup {
 	0% {
-		display: none;
-	}
-	1% {
-		display: block;
 		margin-top: -100%;
 		opacity: 0;
 	}
 
 	100% {
-		display: block;
 		margin-top: 0;
 		opacity: 1;
 	}
