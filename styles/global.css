@@ -208,6 +208,8 @@ a {
 
 .features__article {
 	text-align: left;
+	display: flex;
+	flex-direction: column;
 }
 
 .features__caption {

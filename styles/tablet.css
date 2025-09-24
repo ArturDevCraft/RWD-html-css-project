@@ -4,6 +4,7 @@
 
 .header {
 	background-size: 100% 90%;
+	padding-bottom: 80px;
 }
 
 .header__wrapper {
@@ -20,4 +21,42 @@
 .header__content {
 	width: clamp(200px, 100%, 400px);
 	margin-top: 4.5em;
+}
+
+.features__wrapper {
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	grid-template-rows: repeat(3, auto);
+	justify-content: center;
+}
+
+.features__title {
+	grid-column: 1/7;
+	justify-self: center;
+	max-width: 300px;
+}
+
+.features__list {
+	grid-column: 1/7;
+	flex-direction: row;
+	justify-content: center;
+	column-gap: 30px;
+	margin-bottom: 100px;
+}
+
+.features__article {
+	grid-column: 1/4;
+	padding-right: 30px;
+}
+
+.features__article-picture {
+	grid-column: 4/7;
+	overflow: hidden;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+}
+
+.features__article-img {
+	max-width: 150%;
 }
