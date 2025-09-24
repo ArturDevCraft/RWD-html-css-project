@@ -41,6 +41,11 @@ html {
 	transform: rotate(90deg);
 }
 
+.navigation__switch:checked + .navigation__menu {
+	display: flex;
+	animation: none;
+}
+
 .navigation__menu-element:hover .navigation__dropdown-menu {
 	display: block;
 	position: absolute;
