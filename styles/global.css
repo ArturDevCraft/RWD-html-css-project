@@ -161,7 +161,7 @@ a {
 
 .features {
 	color: var(--font);
-	padding: 1em;
+	padding: 1em 1em 8em 1em;
 }
 
 .features__wrapper {
