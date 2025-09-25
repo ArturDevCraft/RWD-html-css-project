@@ -52,6 +52,7 @@ a {
 	padding: 1em 2em;
 	overflow: hidden;
 	width: 100%;
+	position: relative;
 }
 
 .navigation__burger-icon {
@@ -78,19 +79,16 @@ a {
 
 .navigation__menu {
 	display: block;
-	margin-top: -100%;
-	animation: 0.3s ease-out reverse forwards slideup;
+	animation: 0.8s ease-out reverse forwards slideup;
 	font-size: 1.4rem;
 	flex-direction: column;
 	list-style-type: none;
 	justify-content: center;
 	grid-column: 1/3;
-	padding: 1em 0;
 	width: 100%;
 }
 
 .navigation__switch:checked + .navigation__menu {
-	/* display: block; */
 	animation: 0.8s ease-out forwards slidedown;
 }
 
@@ -299,24 +297,20 @@ a {
 /* Mateusz zwróć uwagę na animację czemu nie działa na jednym tym samym keyframe :-)*/
 @keyframes slidedown {
 	0% {
-		margin-top: -100%;
-		opacity: 0;
+		max-height: 0;
 	}
 
 	100% {
-		margin-top: 0;
-		opacity: 1;
+		max-height: 1000px;
 	}
 }
 
 @keyframes slideup {
 	0% {
-		margin-top: -100%;
-		opacity: 0;
+		max-height: 0;
 	}
 
 	100% {
-		margin-top: 0;
-		opacity: 1;
+		max-height: 1000px;
 	}
 }
