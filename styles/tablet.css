@@ -52,12 +52,6 @@
 
 .features__article-picture {
 	grid-column: 4/7;
-	overflow: hidden;
-	text-align: center;
-	display: flex;
-	justify-content: center;
 }
 
-.features__article-img {
-	max-width: 150%;
-}
+

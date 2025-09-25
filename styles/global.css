@@ -156,6 +156,11 @@ a {
 
 .header__image {
 	margin-top: 80px;
+	max-width: 100%;
+}
+
+.header__img {
+	max-width: 100%;
 }
 
 /* FEATURES SECTION  */
@@ -211,6 +216,17 @@ a {
 	text-align: left;
 	display: flex;
 	flex-direction: column;
+}
+
+.features__article-picture {
+	max-width: 100%;
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+}
+
+.features__article-img {
+	max-width: 150%;
 }
 
 .features__caption {
