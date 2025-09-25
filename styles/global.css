@@ -294,6 +294,115 @@ a {
 	font-size: 1.2em;
 }
 
+/* PRICING */
+.pricing {
+	flex-direction: column;
+	align-items: center;
+	font-size: 1.5rem;
+}
+
+.pricing__wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 6em 1em 2em 1em;
+	text-align: center;
+	width: clamp(50px, 100%, 700px);
+}
+
+.pricing__title {
+	font-size: 3rem;
+	font-weight: 300;
+	margin-bottom: 1em;
+}
+
+.pricing__description {
+	color: var(--font-text);
+	margin-bottom: 1em;
+}
+
+.pricing__cards {
+	align-items: center;
+	display: flex;
+	list-style-type: none;
+	flex-direction: column;
+	row-gap: 30px;
+	padding: 1em 2em;
+}
+
+.pricing__card {
+	align-items: center;
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 3em;
+	width: clamp(50px, 100%, 600px);
+}
+
+.pricing__card-header {
+	display: flex;
+	justify-content: space-between;
+	padding: 1.5em 2em;
+	width: 100%;
+}
+
+.pricing__card:first-child .pricing__card-header {
+	background-color: var(--card-header-bg-one);
+}
+
+.pricing__card:nth-child(2) .pricing__card-header {
+	background-color: var(--card-header-bg-two);
+}
+
+.pricing__card:nth-child(3) .pricing__card-header {
+	background-color: var(--card-header-bg-three);
+}
+
+.pricing__card-title {
+	color: var(--font);
+	font-size: 1.3em;
+	font-weight: 400;
+}
+
+.pricing__card-price {
+	font-weight: 600;
+	font-size: 1.3em;
+}
+
+.pricing__card:first-child .pricing__card-price {
+	color: var(--card-header-font-one);
+}
+
+.pricing__card:nth-child(2) .pricing__card-price {
+	color: var(--card-header-font-two);
+}
+
+.pricing__card:nth-child(3) .pricing__card-price {
+	color: var(--card-header-font-three);
+}
+
+.pricing__card-list {
+	color: var(--font-text);
+	list-style-type: none;
+	line-height: 4;
+	padding: 1em 0;
+	text-align: center;
+}
+
+.pricing__card-button {
+	background: none;
+	border: 2px solid var(--pricing-button);
+	color: var(--pricing-button);
+	font-size: 1.7rem;
+	font-weight: 500;
+	padding: 0.8em 2em;
+}
+
+.pricing__card-button:hover {
+	background-color: var(--pricing-button);
+	color: var(--font-light);
+}
+
 /* Mateusz zwróć uwagę na animację czemu nie działa na jednym tym samym keyframe :-)*/
 @keyframes slidedown {
 	0% {
