@@ -54,4 +54,15 @@
 	grid-column: 4/7;
 }
 
+.pricing__cards {
+	flex-direction: row;
+	justify-content: center;
+}
 
+.pricing__card {
+	width: clamp(50px, 100%, 300px);
+}
+
+.get-start__title {
+	font-size: 4rem;
+}

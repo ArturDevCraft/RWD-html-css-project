@@ -299,13 +299,14 @@ a {
 	flex-direction: column;
 	align-items: center;
 	font-size: 1.5rem;
+	padding: 8em 0;
 }
 
 .pricing__wrapper {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	padding: 6em 1em 2em 1em;
+	padding: 1em;
 	text-align: center;
 	width: clamp(50px, 100%, 700px);
 }
@@ -401,6 +402,42 @@ a {
 .pricing__card-button:hover {
 	background-color: var(--pricing-button);
 	color: var(--font-light);
+}
+
+/* GET-START */
+
+.get-start {
+	background-color: rgb(90, 172, 255);
+	font-size: 1.4rem;
+	color: var(--font-light);
+}
+
+.get-start__wrapper {
+	padding: 8em 2em;
+	text-align: center;
+}
+
+.get-start__title {
+	font-weight: 300;
+	margin-bottom: 1.2em;
+	font-size: 3rem;
+	text-align-last: left;
+}
+
+.get-start__item-text {
+	margin-bottom: 1.3em;
+}
+
+.get-start__item-rating {
+	color: var(--rating);
+	font-size: 1.2em;
+}
+
+.get-start__button {
+	background: none;
+	border: none;
+	padding: 0 0.5em;
+	cursor: pointer;
 }
 
 /* Mateusz zwróć uwagę na animację czemu nie działa na jednym tym samym keyframe :-)*/
