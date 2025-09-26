@@ -440,6 +440,67 @@ a {
 	cursor: pointer;
 }
 
+/* FOOTER  */
+.footer {
+	background-color: var(--footer-bg);
+	flex-direction: column;
+	align-items: center;
+	color: var(--font-text);
+	font-size: 1.4rem;
+}
+
+.footer__wrapper {
+	padding: 2em 1.5em;
+}
+
+.footer__list {
+	list-style-type: none;
+	line-height: 2.5;
+}
+
+.footer__section {
+	padding: 0.8em 0.5em;
+}
+
+.footer__section-title {
+	color: var(--font-light);
+	padding: 0.6em 0;
+	font-weight: 300;
+}
+
+.footer__link {
+	color: var(--font-text);
+}
+
+.footer__social-link {
+	background-color: var(--font-text);
+	border-radius: 50%;
+	color: var(--font-light);
+	display: inline-block;
+	font-size: 2rem;
+	line-height: 4rem;
+	width: 4rem;
+	height: 4rem;
+	text-align: center;
+	vertical-align: middle;
+	margin: 1em 0.2em 0;
+}
+
+.footer__link:hover {
+	color: var(--font-light);
+}
+
+.footer__bottom {
+	background-color: var(--footer-bg-darker);
+	text-align: center;
+	padding: 2em 1em;
+	align-self: stretch;
+}
+
+.footer__link-colored {
+	color: var(--font-colored);
+}
+
 /* Mateusz zwróć uwagę na animację czemu nie działa na jednym tym samym keyframe :-)*/
 @keyframes slidedown {
 	0% {

@@ -66,3 +66,11 @@
 .get-start__title {
 	font-size: 4rem;
 }
+
+.footer__wrapper {
+	display: grid;
+	grid-template-columns: minmax(0, 0.8fr) minmax(0, auto);
+	justify-content: center;
+	width: fit-content;
+	column-gap: 50px;
+}

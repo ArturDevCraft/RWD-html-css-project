@@ -70,3 +70,7 @@ html {
 	display: block;
 	justify-self: end;
 }
+
+.footer__wrapper {
+	display: flex;
+}
