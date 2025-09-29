@@ -22,6 +22,7 @@ html {
 	max-height: 100%;
 	justify-content: center;
 	position: relative;
+	overflow: visible;
 }
 
 .navigation__dropdown-menu {
